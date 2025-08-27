@@ -1,0 +1,56 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f8f8f8;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    max-width: 400px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    padding: 32px 24px;
+    text-align: center;
+}
+.timer-display {
+    font-size: 3em;
+    margin: 24px 0;
+}
+.progress-bar {
+    width: 100%;
+    height: 12px;
+    background: #eee;
+    border-radius: 6px;
+    margin-bottom: 24px;
+    overflow: hidden;
+}
+#progress {
+    height: 100%;
+    width: 0%;
+    background: #ff6347;
+    transition: width 0.3s;
+}
+.controls button, .mode-switch button {
+    margin: 8px 4px;
+    padding: 10px 24px;
+    border: none;
+    border-radius: 8px;
+    background: #ff6347;
+    color: #fff;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.controls button:hover, .mode-switch button:hover {
+    background: #e5533d;
+}
+.pomodoro-count {
+    margin-top: 24px;
+    font-size: 1.1em;
+}
+.pomodoro-img {
+    margin-top: 24px;
+    width: 80px;
+    height: auto;
+}

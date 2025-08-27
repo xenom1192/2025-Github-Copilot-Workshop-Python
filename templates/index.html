@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ポモドーロタイマー</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>ポモドーロタイマー</h1>
+        <div class="timer-display">
+            <span id="timer">25:00</span>
+        </div>
+        <div class="progress-bar">
+            <div id="progress"></div>
+        </div>
+        <div class="controls">
+            <button id="start">開始</button>
+            <button id="stop">停止</button>
+            <button id="reset">リセット</button>
+        </div>
+        <div class="mode-switch">
+            <button id="work-mode">作業</button>
+            <button id="short-break-mode">短休憩</button>
+            <button id="long-break-mode">長休憩</button>
+        </div>
+        <div class="pomodoro-count">
+            今日のポモドーロ回数: <span id="count">0</span>
+        </div>
+        <img src="/static/pomodoro.png" alt="Pomodoro" class="pomodoro-img">
+    </div>
+</body>
+</html>
